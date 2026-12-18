@@ -197,7 +197,7 @@ jobs:
     name: Build, Scan & Push
     needs: [build]
     if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
-    uses: wilddog64/shopping-cart-infra/.github/workflows/build-push-deploy.yml@542bb0116dbbbd3b18cd83256759bc60404e1c49
+    uses: wilddog64/shopping-cart-infra/.github/workflows/build-push-deploy.yml@421be49307d1ecdd2463850b67f1a0fd704e1a2e
     with:
       service-name: shopping-cart-payment
       image-name: ghcr.io/wilddog64/shopping-cart-payment
