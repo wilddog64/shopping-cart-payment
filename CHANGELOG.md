@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Fixed
+- Upgrade Spring Boot to 4.1.4 and use its managed dependency versions, including Tomcat 11.0.30, to clear the critical Tomcat CVE.
 - **Image build works on Spring Boot 4.1.** The Dockerfile extracted layers with `-Djarmode=layertools`,
   which Spring Boot 4.1 removed (`Unsupported jarmode 'layertools'`), so the Dependabot bump to 4.1.1 failed
   the Image Build Check. It now uses `-Djarmode=tools extract --layers --launcher`, available since 3.3,
