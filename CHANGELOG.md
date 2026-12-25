@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Fixed
+- Upgrade `rabbitmq-client` to 1.1.1, which brings `spring-cloud-context` 5.0.6 in place of 5.0.2 and clears CVE-2026-59284 (HIGH).
 - Upgrade Spring Boot to 4.1.4 and use its managed dependency versions, including Tomcat 11.0.30, to clear the critical Tomcat CVE.
 - **Image build works on Spring Boot 4.1.** The Dockerfile extracted layers with `-Djarmode=layertools`,
   which Spring Boot 4.1 removed (`Unsupported jarmode 'layertools'`), so the Dependabot bump to 4.1.1 failed
