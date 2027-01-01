@@ -27,7 +27,7 @@ jobs:
           cache-dependency-path: go/go.sum
       - run: test -z "$(gofmt -l .)"
       - run: go vet ./...
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.7.2
           working-directory: go
