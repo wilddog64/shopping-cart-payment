@@ -26,4 +26,4 @@ commonLabels:
 images:
   - name: ghcr.io/your-org/payment-service
     newName: ghcr.io/wilddog64/shopping-cart-payment
-    newTag: sha-ada14a1447ad894614c4b5300ed3988ecba3d8ff
+    newTag: sha-a95c0f700583d361d580a038414d84feb4577d30
